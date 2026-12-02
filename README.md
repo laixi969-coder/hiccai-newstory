@@ -12,8 +12,11 @@
 | [references/03-short-drama-and-comic.md](./references/03-short-drama-and-comic.md) | 原创短剧 / 动态漫 / 沙雕漫 / AI 剧 | 红果/抖音/快手作者雷达、6 步防崩流水线、3 个骨架反转、单批 ≤5 集、真人 300–600 字 / 漫剧 700–1000 字实拍分镜格式、3 秒/30 秒/集尾三层钩、双层爽点、投流切片 |
 | [references/04-ip-adaptation-and-video2script.md](./references/04-ip-adaptation-and-video2script.md) | IP 小说转剧本 & 视频逐镜扒剧 | 30–50 章双拆书、兔包 4 阶段改编流、多章改一集换算、投稿项目书、羊文学 3 步漫改、视频逐镜还原与精编规范 |
 | [references/05-deconstruct-audit-deai.md](./references/05-deconstruct-audit-deai.md) | 拆书 × 毒舌审稿 × 破朱雀去痕 | 分章/合并双拆书、伏笔账本、37 项毒点雷达、黄金主编 5 维打分与段位评级、林教头三步瘦身法、困惑度/突发性破朱雀 6 步手术 |
+| [references/06-distinctive-character-craft.md](./references/06-distinctive-character-craft.md) | 鲜明角色塑造引擎 | 角色卡 2.0 五维升级、10 大高辨识度影视骨相与跨骨相混搭、专属解题算法、4 维盲认语言指纹、四大载体落位法、角色鲜明度红队 5 测 |
 
 ## 快速调用示例
+
+- **鲜明角色塑造 / 人设锐化**：`用 hiccai-newstory 帮我用 06 角色骨相库给这部短剧/小说捏一套过目难忘的主角+强反派+黄金配角角色卡，要求过换人测试和遮名辨声测试`
 
 - **爆款长篇立项 + 黄金三章**：`用 hiccai-newstory 帮我策划一本番茄男频都市高武/规则怪谈爆款长篇，先给 3 个核弹立项切口，选定后写总纲和黄金三章`
 - **高价短篇直出**：`用 hiccai-newstory 写一篇知乎盐选风格的清醒大女主断亲短篇，先出 5 个 200 字高密导语，再按付费卡点写正文并过一遍去 AI 痕`
