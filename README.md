@@ -11,11 +11,13 @@
 | [references/02-short-story.md](./references/02-short-story.md) | 高价短篇变现（知乎/小程序/推文） | 150–300 字高密导语 4 原则与 8 公式、千字三炸弹、付费卡点设计、80% 过稿 5 步流、导语正文例文隔离防同质 |
 | [references/03-short-drama-and-comic.md](./references/03-short-drama-and-comic.md) | 原创短剧 / 动态漫 / 沙雕漫 / AI 剧 | 红果/抖音/快手作者雷达、6 步防崩流水线、3 个骨架反转、单批 ≤5 集、真人 300–600 字 / 漫剧 700–1000 字实拍分镜格式、3 秒/30 秒/集尾三层钩、双层爽点、投流切片 |
 | [references/04-ip-adaptation-and-video2script.md](./references/04-ip-adaptation-and-video2script.md) | IP 小说转剧本 & 视频逐镜扒剧 | 30–50 章双拆书、兔包 4 阶段改编流、多章改一集换算、投稿项目书、羊文学 3 步漫改、视频逐镜还原与精编规范 |
-| [references/05-deconstruct-audit-deai.md](./references/05-deconstruct-audit-deai.md) | 拆书 × 毒舌审稿 × 破朱雀去痕 | 分章/合并双拆书、伏笔账本、37 项毒点雷达、黄金主编 5 维打分与段位评级、林教头三步瘦身法、困惑度/突发性破朱雀 6 步手术 |
-| [references/06-distinctive-character-craft.md](./references/06-distinctive-character-craft.md) | 鲜明角色塑造引擎 | 角色卡 2.0 五维升级、10 大高辨识度影视骨相与跨骨相混搭、专属解题算法、4 维盲认语言指纹、四大载体落位法、角色鲜明度红队 5 测 |
+| [references/05-deconstruct-audit-deai.md](./references/05-deconstruct-audit-deai.md) | 拆书 × 模拟冷读审稿 × 破朱雀去痕 | 分章/合并双拆书、伏笔账本、37 项毒点雷达、模拟冷读与三级问题分层、黄金主编 5 维打分与段位评级、林教头三步瘦身法、困惑度/突发性破朱雀 6 步手术 |
+| [references/06-distinctive-character-craft.md](./references/06-distinctive-character-craft.md) | 鲜明角色塑造引擎 | 角色卡 2.0 五维升级、10 大高辨识度影视骨相与跨骨相混搭、专属解题算法、4 维盲认语言指纹、压力行为变样、四大载体落位法、角色鲜明度红队 5 测 |
+| [references/07-cinematic-craft-and-narrative.md](./references/07-cinematic-craft-and-narrative.md) | 电影级质感 × 对白听感 × 高概念讲法 | 赛道分层开关（精品全开 vs 下沉轻用）、反电报腔与台词三问、6 种商业听感底色、正文文本性溢出、7 件叙事武器与 6 大故事引擎、第一反应内部禁区与音叉试写、物理因果显微防穿帮 |
 
 ## 快速调用示例
 
+- **电影级质感 / 高概念讲法破题**：`用 hiccai-newstory 结合 07 电影级质感模块，先划掉第一反应套路并附被杀废案，给我策划一个高概念悬疑知乎短篇/精品红果短剧，用 200 字音叉片段校音，重点打磨反电报腔潜台词对白与物理防穿帮`
 - **鲜明角色塑造 / 人设锐化**：`用 hiccai-newstory 帮我用 06 角色骨相库给这部短剧/小说捏一套过目难忘的主角+强反派+黄金配角角色卡，要求过换人测试和遮名辨声测试`
 
 - **爆款长篇立项 + 黄金三章**：`用 hiccai-newstory 帮我策划一本番茄男频都市高武/规则怪谈爆款长篇，先给 3 个核弹立项切口，选定后写总纲和黄金三章`
